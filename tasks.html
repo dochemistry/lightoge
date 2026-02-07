@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задания ОГЭ - Тренажёр</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">ОГЭ Информатика</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Главная</a>
+                <a href="tasks.html" class="nav-link active"><i class="fas fa-tasks"></i> Задания</a>
+                <a href="chat.html" class="nav-link"><i class="fas fa-robot"></i> Чат-бот</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="tasks-header">
+            <h1>Задания для подготовки к ОГЭ</h1>
+            <p class="subtitle">50 упражнений по всем темам первой части экзамена. Основано на демоверсии 2025 года.</p>
+
+            <div class="filter-controls">
+                <div class="filter-group">
+                    <label for="topicFilter">Фильтр по теме:</label>
+                    <select id="topicFilter" class="filter-select">
+                        <option value="all">Все темы</option>
+                        <option value="binary">Двоичная система</option>
+                        <option value="logic">Логика</option>
+                        <option value="excel">Электронные таблицы</option>
+                        <option value="alg">Алгоритмы</option>
+                        <option value="networks">Сети и интернет</option>
+                        <option value="files">Файловая система</option>
+                        <option value="address">Адрес</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="difficultyFilter">Сложность:</label>
+                    <select id="difficultyFilter" class="filter-select">
+                        <option value="all">Все</option>
+                        <option value="easy">Лёгкая</option>
+                        <option value="medium">Средняя</option>
+                        <option value="hard">Высокая</option>
+                    </select>
+                </div>
+                <button id="resetFilters" class="btn-secondary">Сбросить фильтры</button>
+            </div>
+        </section>
+
+        <section class="tasks-container">
+            <div class="tasks-grid" id="tasksGrid">
+
+            </div>
+
+            <div class="pagination">
+                <button id="prevPage" class="pagination-btn"><i class="fas fa-chevron-left"></i> Назад</button>
+                <span id="pageInfo" class="page-info">Страница 1 из 5</span>
+                <button id="nextPage" class="pagination-btn">Вперед <i class="fas fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+        <section class="tasks-stats">
+            <h2 class="section-title">Ваша статистика</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" id="totalTasks">50</div>
+                    <div class="stat-label">Всего заданий</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="completedTasks">0</div>
+                    <div class="stat-label">Выполнено</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="correctAnswers">0</div>
+                    <div class="stat-label">Правильных ответов</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="successRate">0%</div>
+                    <div class="stat-label">Успешность</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Тренажёр для подготовки к ОГЭ по информатике • 2026</p>
+            <p>Задания основаны на официальных материалах ФИПИ. Проект разработан для учебных целей.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
